@@ -82,6 +82,7 @@ function renderProductos(productos) {
 
                                     <div class="product-info p-3 bg-light rounded-3 mb-4">
                                         <ul class="list-unstyled mb-0">
+                                            <li><strong>Uso:</strong> ${producto.USO}</li>
                                             <li><strong>Color:</strong> ${producto.COLOR}</li>
                                             <li><strong>Capacidad:</strong> ${producto.TAMANO} oz</li>
                                         </ul>
