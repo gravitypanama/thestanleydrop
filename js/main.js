@@ -61,7 +61,7 @@ function renderProductos(productos) {
                         <div class="card product-card shadow-lg border-0 rounded-4 overflow-hidden">
                             <div class="row g-0 align-items-center">
 
-                                <div class="col-md-8 text-center bg-light p-4 d-flex align-items-center justify-content-center">
+                                <div class="col-md-8 text-center p-4 d-flex align-items-center justify-content-center">
                                     <div id="carousel-${producto.ID}" class="carousel slide w-100">
                                         <div class="carousel-inner">
                                             ${carouselItemsHtml}
