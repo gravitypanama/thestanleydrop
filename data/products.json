@@ -61,7 +61,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41YBF1UUYnL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51ZQv1MAT9L._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41jwz6FnJSL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/51AE4ErDYzL.jpg",
    "ID": 20
  },
  {
@@ -87,7 +87,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51oMyEqyp8L._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ObnNJ373L._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41ourdwdduL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/61g1S6BPPQL.jpg",
    "ID": 18
  },
  {
@@ -113,7 +113,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61cggVEQi1L._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51VnzxSRTlL._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/712OH-ldeQL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/616kyScct1L.jpg",
    "ID": 16
  },
  {
@@ -139,7 +139,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51PvvXHYHtL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71-oQAYW0XL._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61SDc202pWL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/71PsBZgUF+L.jpg",
    "ID": 14
  },
  {
@@ -152,7 +152,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51hZO+buYSL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61+-4jFX3OL._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51FTofJMLSL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/717iikA6MmL.jpg",
    "ID": 13
  },
  {
@@ -161,7 +161,7 @@
    "TAMANO": 30,
    "COLOR": "Twilight",
    "PESO": 2,
-   "PRECIO VENTA": 38.9,
+   "PRECIO VENTA": 35,
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61+Cb2eylVL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71FOslKxqOL._AC_SL1500_.jpg",
@@ -178,7 +178,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/614QBr7-g+L._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81KAKtktsVL._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61BNhhq+bOL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/61JTO0PeFcL.jpg",
    "ID": 11
  },
  {
@@ -200,7 +200,7 @@
    "TAMANO": 40,
    "COLOR": "Moab Pinstripe",
    "PESO": 2,
-   "PRECIO VENTA": 50,
+   "PRECIO VENTA": 45,
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51Kq48RwlgL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61r84J37fcL._AC_SL1500_.jpg",
@@ -230,7 +230,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51kyaXZ-fJL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/514hgX77vOL._AC_SL1500_.jpg",
-   "IMAGEN3": "0+H6+N2:O6+N2:P6+H6+N2:O6+H6+N2:O6",
+   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/41KOL-MMHKL._AC_SL1500_.jpg",
    "ID": 7
  },
  {
@@ -256,7 +256,7 @@
    "ESTADO": 1,
    "IMAGEN1": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51T0638VnVL._AC_SL1500_.jpg",
    "IMAGEN2": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51NyHR8o41L._AC_SL1500_.jpg",
-   "IMAGEN3": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/5117kf15puL._AC_SL1500_.jpg",
+   "IMAGEN3": "https://m.media-amazon.com/images/I/71t+1B68HCL.jpg",
    "ID": 5
  },
  {
